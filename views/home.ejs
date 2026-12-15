@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+
+  <%- include('snippets/heads.ejs') %>
+
+</head>
+
+<body>
+
+  <!-- ================= NAVIGATION ================= -->
+
+  <header class="fixed top-0 left-0 w-full z-50 border-b border-white/[0.06] bg-[#080b12]/90 backdrop-blur-xl">
+
+    <%- include('snippets/header.ejs') %>
+
+  </header>
+
+
+  <main>
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section id="home" class="relative min-h-screen flex items-center pt-28 pb-20 overflow-hidden hero-glow">
+      <div class="absolute inset-0 grid-pattern pointer-events-none"></div>
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 w-full relative z-10">
+        <div class="grid lg:grid-cols-[1.12fr_.88fr] gap-14 items-center">
+          <div class="reveal">
+            <div class="inline-flex items-center gap-3 px-4 py-2 rounded-full glass text-xs text-gray-300 mb-9">
+              <span class="w-2 h-2 rounded-full bg-green-400"></span>
+              OPEN TO OPPORTUNITIES
+            </div>
+            <p class="text-accent text-sm font-semibold tracking-[.2em] uppercase mb-5">Hello, I'm</p>
+            <h1 class="display-font text-5xl sm:text-6xl lg:text-7xl leading-[1.08] font-bold tracking-tight">
+              Your Name<span class="text-accent">.</span><br>
+              <span class="gradient-text">Full-Stack Developer</span>
+            </h1>
+            <p class="text-muted text-base md:text-lg leading-8 max-w-xl mt-8">
+              I build modern websites, robust backend systems and cross-platform mobile applications that solve real
+              problems and help businesses grow.
+            </p>
+            <div class="flex flex-wrap gap-4 mt-10">
+              <a href="#projects" class="primary-btn px-7 py-4 rounded-lg font-semibold text-sm">Explore My Work ↗</a>
+              <a href="assets/cv.pdf" download="Your-Name-CV.pdf"
+                class="outline-btn px-7 py-4 rounded-lg font-semibold text-sm">Download CV ↓</a>
+            </div>
+            <div class="flex flex-wrap items-center gap-x-9 gap-y-4 mt-14 text-sm text-gray-400">
+              <div class="status-dot relative ml-4">Available for projects</div>
+              <div><span class="text-white font-semibold">Web & Mobile</span> Development</div>
+            </div>
+          </div>
+
+          <div class="relative reveal">
+            <div class="absolute inset-0 bg-blue-600/10 blur-[100px] rounded-full"></div>
+            <div class="glass rounded-3xl p-3 md:p-4 relative max-w-md mx-auto">
+              <img src="assets/images/profile.png" alt="Professional portrait of Your Name"
+                class="w-full aspect-[4/5] object-cover rounded-2xl"
+                onerror="this.onerror=null;this.src='https://placehold.co/700x850/111827/9ca3af?text=Add+Your+Photo';">
+              <div class="absolute -bottom-5 -left-5 glass rounded-xl px-5 py-4">
+                <p class="text-xs text-gray-400 mb-1">Core specialization</p>
+                <p class="font-semibold text-sm">Web Development · Flutter</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TECHNOLOGY STRIP ================= -->
+
+    <section class="border-y border-white/[0.06] bg-white/[0.015] py-8">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <p class="text-center text-xs text-gray-500 uppercase tracking-[.2em] mb-7">Technologies I work with</p>
+        <div
+          class="flex flex-wrap justify-center items-center gap-x-10 gap-y-6 text-gray-400 font-semibold display-font text-sm md:text-base">
+          <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Tailwind CSS</span>
+          <span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>Flutter</span><span>Dart</span>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ABOUT -->
+    <section id="about" class="py-28 lg:py-36">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="grid lg:grid-cols-2 gap-16 lg:gap-24 items-center">
+          <div class="reveal">
+            <div class="flex items-center gap-4 mb-7">
+              <span class="text-accent text-sm font-semibold tracking-widest">01 / ABOUT ME</span>
+              <div class="section-line flex-1 max-w-24"></div>
+            </div>
+            <h2 class="display-font text-4xl md:text-5xl font-bold leading-tight">
+              Engineering solutions, <span class="gradient-text">not just writing code.</span>
+            </h2>
+            <p class="text-muted leading-8 mt-8">
+              I'm a passionate Full-Stack Web Developer and Flutter Developer focused on creating functional, secure and
+              visually compelling digital experiences.
+            </p>
+            <p class="text-muted leading-8 mt-5">
+              My experience spans frontend interfaces, backend development, database management, API integration and
+              mobile application development. I enjoy turning ideas and business requirements into reliable software.
+            </p>
+            <p class="text-muted leading-8 mt-5">
+              I value clean code, continuous learning, practical problem-solving and delivering products that provide a
+              great experience for the people who use them.
+            </p>
+            <div class="flex flex-wrap gap-4 mt-9">
+              <a href="#contact" class="text-accent font-semibold text-sm">
+                Let's work together →
+              </a>
+
+              <a href="assets/images/chriscv.pdf" target="_blank" rel="noopener noreferrer"
+                class="text-gray-300 hover:text-white font-semibold text-sm">
+                View my CV ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-4 reveal">
+            <div class="skill-card rounded-2xl p-7 min-h-48 flex flex-col justify-between">
+              <span class="text-accent text-3xl">⌘</span>
+              <div>
+                <h3 class="font-bold text-lg">Clean Code</h3>
+                <p class="text-gray-500 text-sm mt-2">Maintainable and structured solutions.</p>
+              </div>
+            </div>
+            <div class="skill-card rounded-2xl p-7 min-h-48 flex flex-col justify-between mt-8">
+              <span class="text-accent text-3xl">◈</span>
+              <div>
+                <h3 class="font-bold text-lg">Scalability</h3>
+                <p class="text-gray-500 text-sm mt-2">Systems designed for growth.</p>
+              </div>
+            </div>
+            <div class="skill-card rounded-2xl p-7 min-h-48 flex flex-col justify-between">
+              <span class="text-accent text-3xl">✳</span>
+              <div>
+                <h3 class="font-bold text-lg">User Experience</h3>
+                <p class="text-gray-500 text-sm mt-2">Intuitive and accessible interfaces.</p>
+              </div>
+            </div>
+            <div class="skill-card rounded-2xl p-7 min-h-48 flex flex-col justify-between mt-8">
+              <span class="text-accent text-3xl">↗</span>
+              <div>
+                <h3 class="font-bold text-lg">Problem Solving</h3>
+                <p class="text-gray-500 text-sm mt-2">Technology for real-world needs.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERTISE -->
+    <section id="expertise" class="py-28 bg-[#0c111b] border-y border-white/[0.05]">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="max-w-2xl mb-16 reveal">
+          <div class="flex items-center gap-4 mb-7">
+            <span class="text-accent text-sm font-semibold tracking-widest">02 / EXPERTISE</span>
+            <div class="section-line flex-1 max-w-24"></div>
+          </div>
+          <h2 class="display-font text-4xl md:text-5xl font-bold">What I bring to <span class="gradient-text">the
+              table.</span></h2>
+          <p class="text-muted mt-6 leading-8">A combination of engineering skills and technical creativity to deliver
+            complete digital solutions.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <article class="skill-card rounded-2xl p-8 reveal">
+            <div class="w-12 h-12 rounded-xl bg-blue-500/10 text-accent flex items-center justify-center text-2xl mb-7">
+              ◫</div>
+            <h3 class="text-xl font-bold mb-4">Frontend Development</h3>
+            <p class="text-muted text-sm leading-7">Responsive, accessible and engaging interfaces for websites and web
+              applications.</p>
+            <div class="flex flex-wrap gap-2 mt-7"><span class="tag">HTML</span><span class="tag">CSS</span><span
+                class="tag">JavaScript</span><span class="tag">Tailwind</span></div>
+          </article>
+          <article class="skill-card rounded-2xl p-8 reveal">
+            <div class="w-12 h-12 rounded-xl bg-blue-500/10 text-accent flex items-center justify-center text-2xl mb-7">
+              { }</div>
+            <h3 class="text-xl font-bold mb-4">Backend Development</h3>
+            <p class="text-muted text-sm leading-7">Secure APIs, server-side applications, authentication systems and
+              business logic.</p>
+            <div class="flex flex-wrap gap-2 mt-7"><span class="tag">Node.js</span><span class="tag">Express</span><span
+                class="tag">REST APIs</span><span class="tag">JWT</span></div>
+          </article>
+          <article class="skill-card rounded-2xl p-8 reveal">
+            <div class="w-12 h-12 rounded-xl bg-blue-500/10 text-accent flex items-center justify-center text-2xl mb-7">
+              ◉</div>
+            <h3 class="text-xl font-bold mb-4">Database Engineering</h3>
+            <p class="text-muted text-sm leading-7">Data modelling, database relationships, storage and efficient
+              queries.</p>
+            <div class="flex flex-wrap gap-2 mt-7"><span class="tag">MongoDB</span><span
+                class="tag">Mongoose</span><span class="tag">PostgreSQL</span></div>
+          </article>
+          <article class="skill-card rounded-2xl p-8 reveal">
+            <div class="w-12 h-12 rounded-xl bg-blue-500/10 text-accent flex items-center justify-center text-2xl mb-7">
+              ◈</div>
+            <h3 class="text-xl font-bold mb-4">E-Commerce Development</h3>
+            <p class="text-muted text-sm leading-7">Online stores with product catalogues, payment integration,
+              inventory and order management.</p>
+            <div class="flex flex-wrap gap-2 mt-7"><span class="tag">Paystack</span><span
+                class="tag">Node.js</span><span class="tag">MongoDB</span></div>
+          </article>
+          <article class="skill-card rounded-2xl p-8 reveal">
+            <div class="w-12 h-12 rounded-xl bg-blue-500/10 text-accent flex items-center justify-center text-2xl mb-7">
+              ▣</div>
+            <h3 class="text-xl font-bold mb-4">Mobile Development</h3>
+            <p class="text-muted text-sm leading-7">Cross-platform mobile applications with Flutter, Dart and backend
+              connectivity.</p>
+            <div class="flex flex-wrap gap-2 mt-7"><span class="tag">Flutter</span><span class="tag">Dart</span><span
+                class="tag">API Integration</span></div>
+          </article>
+          <article class="skill-card rounded-2xl p-8 reveal">
+            <div class="w-12 h-12 rounded-xl bg-blue-500/10 text-accent flex items-center justify-center text-2xl mb-7">
+              ↗</div>
+            <h3 class="text-xl font-bold mb-4">Deployment & Maintenance</h3>
+            <p class="text-muted text-sm leading-7">Deploying and maintaining applications, configuring servers and
+              troubleshooting production systems.</p>
+            <div class="flex flex-wrap gap-2 mt-7"><span class="tag">Linux</span><span class="tag">Nginx</span><span
+                class="tag">PM2</span><span class="tag">Git</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS: replace image files with your own screenshots -->
+    <section id="projects" class="py-28 lg:py-36">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16 reveal">
+          <div>
+            <div class="flex items-center gap-4 mb-7">
+              <span class="text-accent text-sm font-semibold tracking-widest">03 / SELECTED WORK</span>
+              <div class="section-line flex-1 max-w-24"></div>
+            </div>
+            <h2 class="display-font text-4xl md:text-5xl font-bold">Projects that <span class="gradient-text">speak for
+                themselves.</span></h2>
+            <p class="text-muted mt-5 max-w-xl leading-8">A selection of projects demonstrating my development
+              experience and technical capabilities.</p>
+          </div>
+          <a href="https://github.com/Chrisdonmba" target="_blank" rel="noopener noreferrer"
+            class="text-sm font-semibold text-accent hover:text-white transition">Explore GitHub ↗</a>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-7">
+          <article class="project-card rounded-2xl overflow-hidden reveal">
+            <div class="overflow-hidden">
+              <a href="https://pkjersey.com" target="_blank" rel="noopener noreferrer">
+                <img src="assets/images/project-1.png" alt="Screenshot of Dozex Global Technologies website"
+                  class="project-image"
+                  onerror="this.onerror=null;this.src='https://placehold.co/900x600/15352f/9ee5cb?text=Project+Screenshot+2';">
+              </a>
+            </div>
+            <div class="p-7">
+              <div class="flex justify-between items-center mb-4"><span class="text-xs text-accent font-semibold">01 —
+                  E-COMMERCE</span><span class="text-xs text-gray-500">Web Application</span></div>
+              <h3 class="display-font text-2xl font-bold">PK Jersey Store</h3>
+              <p class="text-muted text-sm leading-7 mt-4">An online football jersey store featuring product catalogues,
+                size selection, inventory management, checkout and order processing.</p>
+              <div class="flex flex-wrap gap-2 mt-6"><span class="tag">Node.js</span><span
+                  class="tag">Express</span><span class="tag">MongoDB</span><span class="tag">Paystack</span></div>
+              <a href="https://github.com/Chrisdonmba/pkjersey" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 mt-7 text-sm font-semibold hover:text-accent">View Project ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card rounded-2xl overflow-hidden reveal">
+            <div class="overflow-hidden">
+              <a href="https://dozextech.com" target="_blank" rel="noopener noreferrer">
+                <img src="assets/images/project-2.png" alt="Screenshot of Dozex Global Technologies website"
+                  class="project-image"
+                  onerror="this.onerror=null;this.src='https://placehold.co/900x600/15352f/9ee5cb?text=Project+Screenshot+2';">
+              </a>
+            </div>
+            <div class="p-7">
+              <div class="flex justify-between items-center mb-4"><span class="text-xs text-accent font-semibold">02 —
+                  CORPORATE</span><span class="text-xs text-gray-500">Business Website</span></div>
+              <h3 class="display-font text-2xl font-bold">Dozex Global Technologies</h3>
+              <p class="text-muted text-sm leading-7 mt-4">A corporate technology website and management interface for
+                presenting IT solutions, products, services and business information.</p>
+              <div class="flex flex-wrap gap-2 mt-6"><span class="tag">HTML</span><span class="tag">Tailwind
+                  CSS</span><span class="tag">JavaScript</span><span class="tag">Node.js</span></div>
+              <a href="https://github.com/Chrisdonmba/dozextech" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 mt-7 text-sm font-semibold hover:text-accent">View Project ↗</a>
+            </div>
+          </article>
+
+          <!-- <article class="project-card rounded-2xl overflow-hidden reveal">
+            <div class="overflow-hidden">
+              <img src="assets/images/project-3.jpg" alt="Screenshot of financial services platform"
+                class="project-image"
+                onerror="this.onerror=null;this.src='https://placehold.co/900x600/30234d/c9b4ff?text=Project+Screenshot+3';">
+            </div>
+            <div class="p-7">
+              <div class="flex justify-between items-center mb-4"><span class="text-xs text-accent font-semibold">03 —
+                  FINANCIAL PLATFORM</span><span class="text-xs text-gray-500">Web Application</span></div>
+              <h3 class="display-font text-2xl font-bold">Financial Services Platform</h3>
+              <p class="text-muted text-sm leading-7 mt-4">A financial services application project focused on account
+                interfaces, application architecture, backend functionality and data management.</p>
+              <div class="flex flex-wrap gap-2 mt-6"><span class="tag">JavaScript</span><span
+                  class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MongoDB</span></div>
+              <a href="https://github.com/YOUR-GITHUB-USERNAME/REPOSITORY-3" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 mt-7 text-sm font-semibold hover:text-accent">View Project ↗</a>
+            </div>
+          </article> -->
+
+          <!-- <article class="project-card rounded-2xl overflow-hidden reveal">
+            <div class="overflow-hidden">
+              <img src="assets/images/project-4.jpg" alt="Screenshot of Flutter mobile application"
+                class="project-image"
+                onerror="this.onerror=null;this.src='https://placehold.co/900x600/42291e/ffd0ad?text=Project+Screenshot+4';">
+            </div>
+            <div class="p-7">
+              <div class="flex justify-between items-center mb-4"><span class="text-xs text-accent font-semibold">04 —
+                  MOBILE</span><span class="text-xs text-gray-500">Cross-platform</span></div>
+              <h3 class="display-font text-2xl font-bold">Flutter Applications</h3>
+              <p class="text-muted text-sm leading-7 mt-4">Cross-platform mobile applications featuring modern
+                interfaces, reusable components and API connectivity.</p>
+              <div class="flex flex-wrap gap-2 mt-6"><span class="tag">Flutter</span><span class="tag">Dart</span><span
+                  class="tag">REST API</span></div>
+              <a href="https://github.com/YOUR-GITHUB-USERNAME/REPOSITORY-4" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 mt-7 text-sm font-semibold hover:text-accent">View Project ↗</a>
+            </div>
+          </article> -->
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="py-28 bg-[#0c111b] border-y border-white/[0.05]">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10">
+        <div class="max-w-2xl mb-16 reveal">
+          <span class="text-accent text-sm font-semibold tracking-widest">04 / MY PROCESS</span>
+          <h2 class="display-font text-4xl md:text-5xl font-bold mt-6">From concept <span class="gradient-text">to
+              completion.</span></h2>
+          <p class="text-muted mt-5 leading-8">A structured development approach focused on quality, performance and
+            results.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div class="reveal border-t border-white/10 pt-7"><span class="text-accent text-sm font-semibold">01</span>
+            <h3 class="text-xl font-bold mt-5">Discovery</h3>
+            <p class="text-muted text-sm leading-7 mt-4">Understanding goals, requirements, users and project
+              expectations.</p>
+          </div>
+          <div class="reveal border-t border-white/10 pt-7"><span class="text-accent text-sm font-semibold">02</span>
+            <h3 class="text-xl font-bold mt-5">Planning</h3>
+            <p class="text-muted text-sm leading-7 mt-4">Defining architecture, technologies, features and development
+              strategy.</p>
+          </div>
+          <div class="reveal border-t border-white/10 pt-7"><span class="text-accent text-sm font-semibold">03</span>
+            <h3 class="text-xl font-bold mt-5">Development</h3>
+            <p class="text-muted text-sm leading-7 mt-4">Building, testing and refining the product with attention to
+              detail.</p>
+          </div>
+          <div class="reveal border-t border-white/10 pt-7"><span class="text-accent text-sm font-semibold">04</span>
+            <h3 class="text-xl font-bold mt-5">Delivery</h3>
+            <p class="text-muted text-sm leading-7 mt-4">Deployment, quality checks and ongoing technical support.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================= CONTACT SECTION ================= -->
+
+    <section id="contact" class="py-28 lg:py-36 relative overflow-hidden">
+
+      <div class="absolute w-96 h-96 bg-blue-600/10 blur-[120px] rounded-full -right-20 top-0"></div>
+
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 relative z-10">
+
+        <div class="grid lg:grid-cols-2 gap-16 lg:gap-24">
+
+          <div class="reveal">
+
+            <div class="flex items-center gap-4 mb-7">
+              <span class="text-accent text-sm font-semibold tracking-widest">05 / GET IN TOUCH</span>
+              <div class="section-line flex-1 max-w-24"></div>
+            </div>
+
+            <h2 class="display-font text-5xl md:text-6xl font-bold leading-tight">
+              Have an idea?
+              <span class="gradient-text">Let's build it.</span>
+            </h2>
+
+            <p class="text-muted leading-8 mt-8 max-w-lg">
+              Whether you need a professional website, a backend system, an ecommerce platform or a custom
+              digital solution, I'd love to hear about your project.
+            </p>
+
+            <div class="mt-12 space-y-7">
+
+              <div>
+                <p class="text-xs uppercase tracking-widest text-gray-500 mb-2">Email</p>
+                <a href="mailto:apertushub@gmail.com" class="text-white hover:text-accent transition font-medium">
+                  apertushub@gmail.com
+                </a>
+              </div>
+
+              <div>
+                <p class="text-xs uppercase tracking-widest text-gray-500 mb-2">Location</p>
+                <p class="text-white font-medium">Nigeria · Available Worldwide</p>
+              </div>
+
+              <div>
+                <p class="text-xs uppercase tracking-widest text-gray-500 mb-3">Social Profiles</p>
+
+                <div class="flex gap-5 text-sm font-medium">
+                  <a href="https://github.com/Chrisdonmba" target="_blank" rel="noopener noreferrer"
+                    class="text-gray-400 hover:text-accent">GitHub ↗</a>
+                  <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer"
+                    class="text-gray-400 hover:text-accent">LinkedIn ↗</a>
+                  <a href="https://x.com/" target="_blank" rel="noopener noreferrer"
+                    class="text-gray-400 hover:text-accent">X ↗</a>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <!-- Contact form -->
+
+          <div class="glass rounded-2xl p-7 md:p-10 reveal">
+
+            <h3 class="display-font text-2xl font-bold">Let's discuss your project.</h3>
+
+            <p class="text-muted text-sm mt-3 mb-8">
+              Send a message and let's explore how we can work together.
+            </p>
+
+            <form id="contactForm" class="space-y-6">
+
+              <div>
+                <label for="name" class="text-sm font-medium block mb-2">Your Name</label>
+                <input type="text" id="name" name="name" required placeholder="Enter your name"
+                  class="w-full bg-white/[0.04] border border-white/10 rounded-lg px-4 py-4 text-sm text-white placeholder-gray-600">
+              </div>
+
+              <div>
+                <label for="email" class="text-sm font-medium block mb-2">Email Address</label>
+                <input type="email" id="email" name="email" required placeholder="you@example.com"
+                  class="w-full bg-white/[0.04] border border-white/10 rounded-lg px-4 py-4 text-sm text-white placeholder-gray-600">
+              </div>
+
+              <div>
+                <label for="subject" class="text-sm font-medium block mb-2">Subject</label>
+                <input type="text" id="subject" name="subject" required placeholder="What would you like to discuss?"
+                  class="w-full bg-white/[0.04] border border-white/10 rounded-lg px-4 py-4 text-sm text-white placeholder-gray-600">
+              </div>
+
+              <div>
+                <label for="message" class="text-sm font-medium block mb-2">Project Details</label>
+                <textarea id="message" name="message" rows="5" required placeholder="Tell me about your project..."
+                  class="w-full bg-white/[0.04] border border-white/10 rounded-lg px-4 py-4 text-sm text-white placeholder-gray-600 resize-none"></textarea>
+              </div>
+
+              <button type="submit" class="primary-btn w-full rounded-lg py-4 font-semibold text-sm">
+                Send Message <span class="ml-2">↗</span>
+              </button>
+
+              <p id="formStatus" class="text-xs text-gray-400 text-center" aria-live="polite">
+                Your email application will open to send the message.
+              </p>
+
+            </form>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- ================= FOOTER ================= -->
+
+  <footer class="border-t border-white/[0.06] py-9">
+
+    <%- include('snippets/footer.ejs') %>
+
+  </footer>
+
+
+  <!-- ================= JAVASCRIPT ================= -->
+
+  <script>
+
+    // Current year
+
+    document.getElementById('year').textContent =
+      new Date().getFullYear();
+
+
+    // Mobile navigation
+
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    menuBtn.addEventListener('click', () => {
+
+      const isOpen = !mobileMenu.classList.contains('hidden');
+
+      mobileMenu.classList.toggle('hidden');
+
+      menuBtn.setAttribute('aria-expanded', String(!isOpen));
+      menuBtn.textContent = isOpen ? '☰' : '✕';
+
+    });
+
+
+    // Close mobile menu after clicking a link
+
+    document.querySelectorAll('.mobile-link').forEach(link => {
+
+      link.addEventListener('click', () => {
+
+        mobileMenu.classList.add('hidden');
+        menuBtn.textContent = '☰';
+        menuBtn.setAttribute('aria-expanded', 'false');
+
+      });
+
+    });
+
+
+    // Scroll reveal animations
+
+    const revealElements = document.querySelectorAll('.reveal');
+
+    if ('IntersectionObserver' in window) {
+
+      const observer = new IntersectionObserver((entries, obs) => {
+
+        entries.forEach(entry => {
+
+          if (entry.isIntersecting) {
+
+            entry.target.classList.add('visible');
+            obs.unobserve(entry.target);
+
+          }
+
+        });
+
+      }, {
+        threshold: 0.12
+      });
+
+      revealElements.forEach(element => observer.observe(element));
+
+    } else {
+
+      revealElements.forEach(element => {
+        element.classList.add('visible');
+      });
+
+    }
+
+
+    // Contact form - opens the visitor's email application
+
+    // document.getElementById('contactForm').addEventListener('submit', function (e) {
+
+    //     e.preventDefault();
+
+    //     const name = document.getElementById('name').value.trim();
+    //     const email = document.getElementById('email').value.trim();
+    //     const subject = document.getElementById('subject').value.trim();
+    //     const message = document.getElementById('message').value.trim();
+
+    //     const recipient = 'williamben9045@gmail.com';
+
+    //     const body = `
+    //     Name: ${name}
+    //     Email: ${email}
+
+    //     Message:
+    //     ${message}
+    //                 `;
+
+    //     const mailto = `mailto:${recipient}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+    //     document.getElementById('formStatus').textContent =
+    //         'Opening your email application...';
+
+    //     window.location.href = mailto;
+
+    // });
+
+
+  </script>
+
+
+  <script>
+
+    document.getElementById("contactForm").addEventListener("submit", async function (e) {
+      e.preventDefault();
+
+      const form = this;
+      const button = form.querySelector('button[type="submit"]');
+      const status = document.getElementById("formStatus");
+
+      const formData = {
+        name: document.getElementById("name").value.trim(),
+        email: document.getElementById("email").value.trim(),
+        subject: document.getElementById("subject").value.trim(),
+        message: document.getElementById("message").value.trim()
+      };
+
+      if (!Object.values(formData).every(value => value)) {
+        status.textContent = "Please fill in all fields.";
+        return;
+      }
+
+      button.disabled = true;
+      button.textContent = "Sending...";
+
+      try {
+        const response = await fetch("/send-message", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json"
+          },
+          body: JSON.stringify(formData)
+        });
+
+        const result = await response.json();
+
+        if (!response.ok) {
+          throw new Error(result.message);
+        }
+
+        status.textContent = result.message;
+        status.className = "text-xs text-green-400 text-center";
+
+        form.reset();
+
+      } catch (error) {
+        status.textContent = error.message || "Failed to send email.";
+        status.className = "text-xs text-red-400 text-center";
+
+      } finally {
+        button.disabled = false;
+        button.textContent = "Send Message ↗";
+      }
+    });
+
+  </script>
+
+</body>
+
+</html>

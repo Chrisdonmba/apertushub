@@ -1,0 +1,202 @@
+<meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Full-stack web and Flutter developer building modern websites, scalable backend systems and mobile applications.">
+  <meta name="theme-color" content="#080b12">
+  <meta property="og:title" content="Your Name | Full-Stack & Flutter Developer">
+  <meta property="og:description" content="I build modern digital products, web applications and mobile experiences.">
+  <meta property="og:type" content="website">
+  <title>APERTUS HUB | Christain Izuchukwu | Full-Stack & Flutter Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['DM Sans', 'sans-serif'],
+            display: ['Space Grotesk', 'sans-serif']
+          },
+          colors: {
+            dark: '#080b12',
+            panel: '#101621',
+            accent: '#6d8cff',
+            muted: '#929bad'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #080b12;
+      color: #f1f4fa;
+      font-family: 'DM Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    ::selection {
+      background: #6d8cff;
+      color: white;
+    }
+
+    .display-font {
+      font-family: 'Space Grotesk', sans-serif;
+    }
+
+    .gradient-text {
+      background: linear-gradient(110deg, #fff 10%, #91aaff 50%, #6d8cff 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-glow {
+      background:
+        radial-gradient(circle at 75% 35%, rgba(72, 108, 255, .17), transparent 32%),
+        radial-gradient(circle at 10% 80%, rgba(38, 104, 180, .09), transparent 35%);
+    }
+
+    .grid-pattern {
+      background-image:
+        linear-gradient(rgba(255, 255, 255, .025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, .025) 1px, transparent 1px);
+      background-size: 55px 55px;
+      mask-image: linear-gradient(to bottom, black, transparent 90%);
+    }
+
+    .glass {
+      background: rgba(17, 24, 39, .72);
+      border: 1px solid rgba(255, 255, 255, .09);
+      backdrop-filter: blur(16px);
+    }
+
+    .nav-link {
+      color: #9ca6b8;
+      transition: color .25s ease;
+    }
+
+    .nav-link:hover {
+      color: #fff;
+    }
+
+    .primary-btn {
+      background: #6d8cff;
+      color: #fff;
+      transition: all .3s ease;
+    }
+
+    .primary-btn:hover {
+      background: #829cff;
+      transform: translateY(-3px);
+      box-shadow: 0 12px 35px rgba(109, 140, 255, .25);
+    }
+
+    .outline-btn {
+      border: 1px solid rgba(255, 255, 255, .15);
+      transition: all .3s ease;
+    }
+
+    .outline-btn:hover {
+      border-color: #6d8cff;
+      background: rgba(109, 140, 255, .08);
+    }
+
+    .project-card,
+    .skill-card {
+      background: #101621;
+      border: 1px solid rgba(255, 255, 255, .07);
+      transition: all .35s ease;
+    }
+
+    .project-card:hover,
+    .skill-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(109, 140, 255, .45);
+    }
+
+    .section-line {
+      height: 1px;
+      background: linear-gradient(90deg, #6d8cff, transparent);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .status-dot {
+      position: relative;
+    }
+
+    .status-dot::before {
+      content: '';
+      position: absolute;
+      width: 8px;
+      height: 8px;
+      background: #42d392;
+      border-radius: 50%;
+      left: -16px;
+      top: 50%;
+      transform: translateY(-50%);
+      box-shadow: 0 0 12px #42d392;
+    }
+
+    .project-image {
+      width: 100%;
+      height: 245px;
+      object-fit: cover;
+      display: block;
+      background: #182235;
+      transition: transform .5s ease;
+    }
+
+    .project-card:hover .project-image {
+      transform: scale(1.035);
+    }
+
+    input,
+    textarea {
+      outline: none;
+    }
+
+    input:focus,
+    textarea:focus {
+      border-color: #6d8cff !important;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
